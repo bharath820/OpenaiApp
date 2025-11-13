@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "298838684605",
+    "project_id": "bharathaiapp",
+    "storage_bucket": "bharathaiapp.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:298838684605:android:ef6b6a7e70430aeabfd8d4",
+        "android_client_info": {
+          "package_name": "com.bharathaiapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDdlb1Q2rl6wwfKJqPLkqg_6F8MQjU-f_E"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

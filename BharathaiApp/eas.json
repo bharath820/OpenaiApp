@@ -1,0 +1,45 @@
+{
+  "cli": {
+    "version": ">= 16.17.4",
+    "appVersionSource": "remote"
+  },
+  "build": {
+    "development": {
+      "developmentClient": true,
+      "distribution": "internal",
+      "env": {
+        "GOOGLE_SERVICES_JSON": "@file:GOOGLE_SERVICES_JSON"
+      },
+      "android": {
+        "buildType": "apk",
+        "env": {
+          "GOOGLE_SERVICES_JSON": "@file:GOOGLE_SERVICES_JSON"
+        }
+      }
+    },
+    "preview": {
+      "distribution": "internal",
+      "android": {
+        "buildType": "apk",
+        "env": {
+          "GOOGLE_SERVICES_JSON": "@file:GOOGLE_SERVICES_JSON"
+        }
+      }
+    },
+    "production": {
+      "env": {
+        "GOOGLE_SERVICES_JSON": "@file:GOOGLE_SERVICES_JSON"
+      },
+      "android": {
+        "buildType": "app-bundle",
+        "env": {
+          "GOOGLE_SERVICES_JSON": "@file:GOOGLE_SERVICES_JSON"
+        }
+      },
+      "autoIncrement": true
+    }
+  },
+  "submit": {
+    "production": {}
+  }
+}
